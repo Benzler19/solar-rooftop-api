@@ -1,0 +1,15 @@
+module.exports = {
+    DeviceService: require('./device.service'),
+    ElectionService: require('./election.service'),
+    ZoneService: require('./zone.service'),
+    SubUnitService: require('./sub_unit.service'),
+    SubordinateService: require('./subordinate.service'),
+    CandidateService: require('./candidate.service'),
+    SubordinateScoreService: require('./subordinate-score.service'),
+    ContactService: require('./contact.service'),
+    DashboardService: require('./dashboard.service'),
+    ProjectService: require('./project.service'),
+    HuaweiService: require('./huawei.service'),
+    ZoneService: require('./zone.service'),
+    SolarService: require('./solar.service'),
+}
